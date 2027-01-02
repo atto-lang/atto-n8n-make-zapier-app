@@ -13,9 +13,9 @@ define module domain as
       return Err("invalid retry policy");
     fi
     let int delay = base_ms;
-    for (let int i = 1; i < attempt; i = i + 1) {
+    for (let int i = 1; i < attempt; set i <- i + 1) {
       if delay > cap_ms / 2 then return Ok(cap_ms); fi
-      delay = delay * 2;
+      set delay <- delay * 2;
     }
     return Ok(delay);
   }
