@@ -1,4 +1,4 @@
-> **AI agent instructions (organization-wide):** Before working on code, issues, or pull requests, read and follow the [organization `AGENTS.md`](https://github.com/ores-truffle-oreslang/.github/blob/main/AGENTS.md), including its **merge-first stealth-development policy**. Honor any repository-local `AGENTS.md`, explicit holds, and GitHub-enforced rules.
+> **AI agent instructions (organization-wide):** Before working on code, issues, or pull requests, read and follow the [organization `AGENTS.md`](https://github.com/atto-lang/.github/blob/main/AGENTS.md), including its **merge-first stealth-development policy**. Honor any repository-local `AGENTS.md`, explicit holds, and GitHub-enforced rules.
 
 # Ores Workflows
 
@@ -22,9 +22,10 @@ The historical transfer proposal is not an instruction to move this repository a
 
 ## Development foundation
 
-An Oreslang foundation for repeatable workflow automation inspired by n8n,
-Make, Zapier, and Cortex. Native Spin/http-routing serves an oreslang-ssr
-interface with self-hosted HTMX. Native model code compiles to PostgreSQL DDL.
+An AttoLang foundation for repeatable workflow automation inspired by n8n,
+Make, Zapier, and Cortex. Native Spin/http-routing serves the interface with
+the pinned [atto-ssr](https://github.com/atto-lang/atto-ssr/tree/b87a9932a15ac65421cb55b0eb37b20fbad98480)
+library and self-hosted HTMX. Native model code compiles to PostgreSQL DDL.
 
 **Status: development foundation, not a completed automation platform. Historical tests do not establish current-head validation.**
 The UI previews a fixed illustrative flow. It does not persist or execute a
